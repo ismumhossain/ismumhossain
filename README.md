@@ -1,21 +1,28 @@
-# Hi there :wave:, I am Ismum Hossain
+# Ismum Hossain
 
-I am a Full-Stack Software Engineer.
----
+Software engineer. I build fraud and compliance software for payment firms at [Fintech Den](https://fintechden.com).
 
-<p>
-  <img src="https://i.ibb.co.com/Y7d5z1v/meta-full-stack-engineer-certificate.png" height=150 weight=150 alt="meta-full-stack-engineer-certificate" border="0">
-</p>
+## What I am building
 
-I love to read books :book: and I live to learn.
----
+**Fraud Shield.** Scores card payments and new applications in real time, gives the reasons for every model decision, and keeps an audit entry for each one.
 
-My favourite quote:
----
+**Safeguarding Autopilot.** Matches bank statements against the ledger of customer money each day, raises the breaks, and prepares the records behind the monthly return.
 
->“Give me a lever long enough and a place to stand, and I will
-move the earth.”
-—Archimedes
+Both are tested against public benchmarks under rules that are frozen before each run. A result counts only after a full repeat.
 
+## How I work
 
-I want to do great things and explore as much as possible. I also have a dream to travel to every country in the world.
+- Typed, structured code on the stack the industry runs: Java and Spring, Python, TypeScript and React, PostgreSQL, Kafka, Docker.
+- Models trained with gradient boosting and checked on data they have never seen.
+- Every claim comes with the record that proves it.
+
+## Background
+
+- B.Sc. in Computer Science and Engineering, Green University of Bangladesh (in progress)
+- Freelance software engineer since September 2024
+- Meta Full-Stack Software Engineer Professional Certificate
+- Microsoft AI and ML Engineering Professional Certificate
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ismum-hossain/)
