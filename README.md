@@ -1,6 +1,6 @@
 # Ismum Hossain
 
-Software engineer. I build fraud and compliance software for payment firms at [Fintech Den](https://fintechden.com).
+CTO at [Fintech Den](https://fintechden.com). I build fraud and compliance software for payment firms.
 
 ## What I am building
 
@@ -18,8 +18,8 @@ Both are tested against public benchmarks under rules that are frozen before eac
 
 ## Background
 
-- B.Sc. in Computer Science and Engineering, Green University of Bangladesh (in progress)
-- Freelance software engineer since September 2024
+- CTO at Fintech Den
+- Senior Software Engineer since 2024
 - Meta Full-Stack Software Engineer Professional Certificate
 - Microsoft AI and ML Engineering Professional Certificate
 
